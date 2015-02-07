@@ -11,4 +11,5 @@ Website fields:
 ### Sender
 * Sender name
 * Sender photo
+* Sender memo (post card text)
 * Sender movie (link)
