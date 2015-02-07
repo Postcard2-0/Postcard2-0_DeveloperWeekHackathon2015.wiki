@@ -1,6 +1,6 @@
 ## On windows: 
 
-Navigate into your project directory. <br> On command line, type: `python -m simple.http 8888`
+Navigate into your project directory. <br> On command line, type: `python -m http.server 8888`
 
 ## On Mac:
 
