@@ -10,4 +10,4 @@
 * Run `python manage.py migrate` to apply those changes to the database.
 
 * To generate an admin for the database, run: `python manage.py createsuperuser` <br>
-The database has a superuser account with <br> `username: admin` <br> `password: post2movies`
+The database has a superuser account with <br> `username: admin` <br> `password: post2movie`
